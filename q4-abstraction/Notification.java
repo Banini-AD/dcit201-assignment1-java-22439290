@@ -1,3 +1,10 @@
+/*
+
+Name: Banini Augustine Mawuli Davordzie
+Student Id: 22439290
+Question 4
+
+*/
 public abstract class Notification {
     private final String recipient;
     private final String message;

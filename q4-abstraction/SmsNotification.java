@@ -1,3 +1,10 @@
+/*
+
+Name: Banini Augustine Mawuli Davordzie
+Student Id: 22439290
+Question 4
+
+*/
 public class SmsNotification extends Notification implements Schedulable {
 
     public SmsNotification(String recipient, String message) {
