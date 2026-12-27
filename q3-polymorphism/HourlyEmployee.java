@@ -15,6 +15,10 @@ public class HourlyEmployee extends Employee {
         this.hoursWorked = hoursWorked;
     }
 
+    public double getHoursWorked(){
+        return this.hoursWorked;
+    }
+
     @Override
     public double calculatePay() {
         if (hoursWorked <= 160) {
