@@ -34,7 +34,7 @@ Repository Link: [Code on Github](https://github.com/Banini-AD/dcit201-assignmen
 
 ### Question 1 (Encapsulation)
 
-```bash
+```text
 Valid deposit: true
 Invalid deposit: false
 Withdraw with wrong PIN: false
@@ -50,6 +50,26 @@ Exception in thread "main" java.lang.IllegalArgumentException: Phone number must
         at WalletTest.main(WalletTest.java:37)
 ```
 
+### Question 2 (Inheritance)
+
+```text
+Reg: GR-1234-24 | Capacity: 15 | Accra - Nsawam
+Fare (GHS): 18.50
+
+
+Reg: GW-0337-20 | Capacity: 4 | A/C: true
+Fare (GHS): 40.20
+
+
+Reg: GN-3848-26 | Capacity: 35 | Company: Voltic
+Fare (GHS): 36.00
+
+
+Reg: NW-1212-25 | Capacity: 41 | Company: H & H | Wi-Fi: true
+Fare (GHS): 52.50
+
+```
+
 ## Answers to each question
 
 ### Question 1: Encapsulation
@@ -57,3 +77,28 @@ Exception in thread "main" java.lang.IllegalArgumentException: Phone number must
 `setBalance` is not included to ensure that a wallet's balance is only change through controlled actions like withdrawal, deposits and transfers. Including `setBalance` could make people set balance to invalid values like 0 or negative values.
 
 `getPin` is not included to ensure that user's bank rmations are secure. Including `getPin` may cause unauthorized people to gain access to their banking informations
+
+### Question 2: Inheritance
+
+#### Class Hierarchy
+
+```text
+         Vehicle
+         /   |   \
+        /    |    \
+   Trotro   Taxi   IntercityBus
+                     \
+                     VipBus
+```
+
+#### Compiler Error
+
+```text
+.\Taxi.java:31: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+  public String getRegistrationNumber() {
+                ^
+  overridden method is final
+1 error
+```
+
+The method is marked with `final` in the vehicle class, marking a method as `final` prevents any subclass from overriding or modifying its implementation.
