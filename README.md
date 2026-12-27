@@ -53,3 +53,7 @@ Exception in thread "main" java.lang.IllegalArgumentException: Phone number must
 ## Answers to each question
 
 ### Question 1: Encapsulation
+
+`setBalance` is not included to ensure that a wallet's balance is only change through controlled actions like withdrawal, deposits and transfers. Including `setBalance` could make people set balance to invalid values like 0 or negative values.
+
+`getPin` is not included to ensure that user's bank rmations are secure. Including `getPin` may cause unauthorized people to gain access to their banking informations
