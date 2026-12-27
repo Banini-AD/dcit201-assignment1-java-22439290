@@ -2,7 +2,7 @@
 
 Name: Banini Augustine Mawuli Davordzie
 Student Id: 22439290
-Question 1
+Question 3
 
 */
 public class Employee {
