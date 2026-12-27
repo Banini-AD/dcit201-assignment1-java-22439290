@@ -20,6 +20,6 @@ public double calculateFare(double km){
   }
 
   public String getDetails(){
-    return super.getDetails() + " "  + this.route;
+    return super.getDetails() + " | "  + this.route;
   }
 }
