@@ -12,8 +12,8 @@ public class Payroll {
         return emp.calculatePay() * 0.10;
     } 
 
-  public static double calculateBonus(Employee e, double percent) {
-        return e.calculatePay() * (percent / 100.0);
+  public static double calculateBonus(Employee emp, double percent) {
+        return emp.calculatePay() * (percent / 100.0);
     }
 
     public static String describe(Employee e) {

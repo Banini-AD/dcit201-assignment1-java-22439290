@@ -123,3 +123,11 @@ Kojo is on a fixed amount.
 ```
 
 The method is marked with `final` in the vehicle class, marking a method as `final` prevents any subclass from overriding or modifying its implementation.
+
+### Question 3: Polymorphism
+
+Compile-Time Polymorphism is shown in Payroll.java, the two overloaded versions of calculateBonus.
+
+Runtime Polymorpism is shown in the subclasses (`HourlyEmployee`, `CommissionEmployee`, and `Intern`), overriding `calculatePay()` and `getRole()` from `Employee`. It's also shown in `Payroll.totalPayroll(Employee[] staff)`, when calling `emp.calculatePay()` inside the loop and in `Employee.toString()`, when calling `getRole()` and `calculatePay()` while printing each element of the `Employee[]` array in `PayrollTest.java`.
+
+Even though the array is declared as `Employee[]` staff, each slot in the array stores a reference pointing to a specific subclass object in memory (`HourlyEmployee`, `CommissionEmployee`, or `Intern`).
