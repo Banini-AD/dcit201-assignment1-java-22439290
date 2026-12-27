@@ -2,7 +2,7 @@
 
 Name: Banini Augustine Mawuli Davordzie
 Student Id: 22439290
-Question 1
+Question 2
 
 */
 public class Trotro extends Vehicle{
@@ -15,10 +15,12 @@ baseFare, String route){
   this.route = route;
 }
 
+@Override
 public double calculateFare(double km){
     return super.baseFare + (0.80* km);
   }
 
+@Override
   public String getDetails(){
     return super.getDetails() + " | "  + this.route;
   }

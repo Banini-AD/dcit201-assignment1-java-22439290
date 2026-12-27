@@ -2,7 +2,7 @@
 
 Name: Banini Augustine Mawuli Davordzie
 Student Id: 22439290
-Question 1
+Question 2
 
 */
 public class Taxi extends Vehicle {
@@ -13,6 +13,7 @@ public class Taxi extends Vehicle {
     this.airConditioned = airConditioned;
   }
 
+@Override
   public double calculateFare(double km){
     if(airConditioned){
         return super.calculateFare(km) + (0.2 * super.calculateFare(km));
