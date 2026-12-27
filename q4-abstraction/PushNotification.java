@@ -1,4 +1,10 @@
+/*
 
+Name: Banini Augustine Mawuli Davordzie
+Student Id: 22439290
+Question 4
+
+*/
 public class PushNotification extends Notification {
 
     public PushNotification(String recipient, String message) {
