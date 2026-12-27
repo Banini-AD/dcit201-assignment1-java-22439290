@@ -17,7 +17,7 @@ baseFare, String route){
 
 @Override
 public double calculateFare(double km){
-    return super.baseFare + (0.80* km);
+    return super.baseFare + (0.80 * km);
   }
 
 @Override
