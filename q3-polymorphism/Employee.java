@@ -34,6 +34,6 @@ public class Employee {
 
     @Override
     public String toString() {
-        return this.staffId + this.name + this.getRole() + String.format("%.2f", this.calculatePay());
+        return "Staff Id: " + this.staffId + " | Staff Name: " +  this.name + " | Staff Role: " + this.getRole() + " | Staff Pay: " +  String.format("%.2f", this.calculatePay());
     }
 }

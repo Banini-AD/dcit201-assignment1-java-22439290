@@ -1,6 +1,6 @@
 public class Payroll {
   public static double totalPayroll (Employee[] staff){
-    double total;
+    double total = 0;
     for (Employee emp: staff ){
       total += emp.calculatePay();
     }

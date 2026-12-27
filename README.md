@@ -70,6 +70,27 @@ Fare (GHS): 52.50
 
 ```
 
+### Question 3 (Polymorphism)
+
+```text
+Staff Id: EMP1 | Staff Name: Ama | Staff Role: Salaried | Staff Pay: 3500.00
+Staff Id: EMP2 | Staff Name: Eddy | Staff Role: Hourly | Staff Pay: 3650.00
+Staff Id: EMP3 | Staff Name: Elvis | Staff Role: Commission | Staff Pay: 3000.00
+Staff Id: INT1 | Staff Name: Kojo | Staff Role: Intern | Staff Pay: 1200.00
+
+Total Payroll: GHS 11350.00
+
+BONUS CHECK (Ama)
+Bonus (10%): GHS 350.00
+Bonus (20%):  GHS 700.00
+
+
+Ama is on a fixed amount.
+Eddy worked 175.0 hours.
+Elvis sold GHS 15000.00.
+Kojo is on a fixed amount.
+```
+
 ## Answers to each question
 
 ### Question 1: Encapsulation
