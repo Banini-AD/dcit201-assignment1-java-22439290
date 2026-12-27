@@ -32,6 +32,24 @@ Repository Link: [Code on Github](https://github.com/Banini-AD/dcit201-assignmen
 
 ## Output of each question
 
+### Question 1 (Encapsulation)
+
+```bash
+Valid deposit: true
+Invalid deposit: false
+Withdraw with wrong PIN: false
+Successful withdrawal: true
+Transfer to Akua: true
+Withdraw larger than balance: false
+Withdraw breaking daily limit: false
+Change PIN: true
+Fredrick 024****300 : GHS 96300.00
+Akua 024****020 : GHS 2500.00
+Exception in thread "main" java.lang.IllegalArgumentException: Phone number must be 10 digits starting with 0.
+        at MoMoWallet.<init>(MoMoWallet.java:19)
+        at WalletTest.main(WalletTest.java:37)
+```
+
 ## Answers to each question
 
 ### Question 1: Encapsulation
