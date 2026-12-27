@@ -1,3 +1,10 @@
+/* 
+
+Name: Banini Augustine Mawuli Davordzie
+Student Id: 22439290
+Question 1
+
+*/
 public class Vehicle {
   private final String registrationNumber;
   private final int capacity;
@@ -24,6 +31,6 @@ baseFare){
   }
 
   public String getDetails(){
-    return "Reg: " + this.registrationNumber + " | Capacity" + this.capacity;
+    return "Reg: " + this.registrationNumber + " | Capacity: " + this.capacity;
   }
 }

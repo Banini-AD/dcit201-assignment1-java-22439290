@@ -11,16 +11,16 @@ Repository Link: [Code on Github](https://github.com/Banini-AD/dcit201-assignmen
 1. **Clone or download the projects repository and navigate to the specific questions directory:**
 
     ```bash
-    cd dcit201-assignment1-java-22439290/ Question folder
+    cd dcit201-assignment1-java-22439290/question-directory
     ```
 
 2. **Compile the Java files:**
 
    ```bash
-   javac MainClass.java Test.java
+   javac MainClasses.java Test.java
    ```
 
-   (Note: Replace `MainClass.java` and `Test.java` with the actual class name and the testing file name respectively);
+   (Note: Replace `MainClass.java` and `Test.java` with the actual class file name(s) and the testing file name respectively);
 
 3. **Run the test Program:**
 

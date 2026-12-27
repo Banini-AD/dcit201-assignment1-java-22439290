@@ -1,3 +1,10 @@
+/* 
+
+Name: Banini Augustine Mawuli Davordzie
+Student Id: 22439290
+Question 1
+
+*/
 public class WalletTest {
     public static void main(String[] args) {
         MoMoWallet wallet1 = new MoMoWallet("Fredrick", "0242314300", "1234");
