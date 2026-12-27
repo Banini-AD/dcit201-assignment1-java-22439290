@@ -26,9 +26,4 @@ public class Taxi extends Vehicle {
   public String getDetails(){
     return super.getDetails() + " | A/C: " + airConditioned;
   }
-
-  @Override
-  public String getRegistrationNumber() {
-    return "TAXI-" + super.getRegistrationNumber();
-}
 }

@@ -24,7 +24,5 @@ public class VehicleTest {
       System.out.printf("Fare (GHS): %.2f%n" , veh.calculateFare(20));
       System.out.println("\n");
     }
-
-    System.out.println(veh3.getRegistrationNumber());
   }
 }
