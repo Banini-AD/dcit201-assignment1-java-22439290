@@ -91,6 +91,22 @@ Elvis sold GHS 15000.00.
 Kojo is on a fixed amount.
 ```
 
+### Question 4 (Abstraction)
+
+```text
+Channel: SMS | Recipient: 0241234567 | Message: Your mobile money transfer was... | Cost: 0.05
+Channel: SMS | Recipient: 0509876543 | Message: Dear valued customer, your mon... | Cost: 0.10
+Channel: Email | Recipient: kwame.mensah@example.com | Message: Welcome to our platform! Verif... | Cost: 0.00
+Channel: Push | Recipient: tok_9876543210ab | Message: New login detected on your dev... | Cost: 0.00
+Failed to send: Invalid recipient (12345)
+
+Total Cost: GHS 0.15
+
+Scheduled SMS | Recipient: 0241234567 | DateTime: 2026-12-28 09:00
+Scheduled SMS | Recipient: 0509876543 | DateTime: 2026-12-28 09:00
+Scheduled Email | Recipient: kwame.mensah@example.com | DateTime: 2026-12-28 09:00
+```
+
 ## Answers to each question
 
 ### Question 1: Encapsulation
@@ -131,3 +147,14 @@ Compile-Time Polymorphism is shown in Payroll.java, the two overloaded versions 
 Runtime Polymorpism is shown in the subclasses (`HourlyEmployee`, `CommissionEmployee`, and `Intern`), overriding `calculatePay()` and `getRole()` from `Employee`. It's also shown in `Payroll.totalPayroll(Employee[] staff)`, when calling `emp.calculatePay()` inside the loop and in `Employee.toString()`, when calling `getRole()` and `calculatePay()` while printing each element of the `Employee[]` array in `PayrollTest.java`.
 
 Even though the array is declared as `Employee[]` staff, each slot in the array stores a reference pointing to a specific subclass object in memory (`HourlyEmployee`, `CommissionEmployee`, or `Intern`).
+
+### Question 4: Abstraction
+
+```text
+NotificationTest.java:22: error: Notification is abstract; cannot be instantiated
+        Notification n = new Notification("0244123456", "Hello");
+                         ^
+1 error
+```
+
+The `Notification` class is declared with the `abstract` keyword, which tells the Java compiler that the class is incomplete.
